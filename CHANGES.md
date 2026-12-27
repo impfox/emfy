@@ -1,3 +1,14 @@
+0.4.1 (Numou the Impfox's fork)
+-------------------------------
+
+### Added
+
+- Add lexical-binding cookie to init.el
+
+### Changed
+
+- Increment version number for no particular reason lol
+
 0.4.0 (UNRELEASED)
 ------------------
 
