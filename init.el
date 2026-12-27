@@ -1,13 +1,14 @@
-;;; init.el --- Emfy 0.4.0 <https://github.com/susam/emfy>
+;; -*- lexical-binding: t; -*-
+; magic cookie above is now requires as of GNU emacs version 31.1
+; it must be on the very first line of init.el, and commented out.
 
-;;; Commentary:
+;;; init.el --- Emfy 0.4.1n <https://github.com/impfox/emfy>
+; forked from Emfy 0.4.0 <https://github.com/susam/emfy>
 
 ;; A very basic dark and sleek Emacs setup for general purpose
 ;; editing and programming.
 
 ;;; Code:
-
-
 ;;; Look and Feel ====================================================
 
 ;; Tweak UI.
